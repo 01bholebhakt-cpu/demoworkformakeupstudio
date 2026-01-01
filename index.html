@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & Meta Tags -->
+    <title>Prity' Beauty Parlour | Luxury Salon & Bridal Studio in Katihar</title>
+    <meta name="description" content="Experience premium beauty services at Prity' Beauty Parlour, Katihar. Expert Bridal Makeup, Hair Styling, and Skin Care. Book your luxury appointment today.">
+    <meta name="keywords" content="Beauty Parlour Katihar, Bridal Makeup Bihar, Luxury Salon, Prity Beauty Parlour, Best Makeup Artist Katihar, Indian Bridal Makeup">
+    <meta name="author" content="Prity' Beauty Parlour">
+    
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="Prity' Beauty Parlour - Luxury & Elegance">
+    <meta property="og:description" content="Katihar's premier destination for bridal makeovers and luxury beauty treatments.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=1200">
+    <meta property="og:url" content="https://pritys-makeover-salon.com">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts: Cinzel (Serif Luxury) & Lato (Clean Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "name": "Prity' Beauty Parlour",
+      "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1000",
+      "telephone": "+91 6207344063",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Durgasthan, 1 No Colony, Kalibari, Tiarpara",
+        "addressLocality": "Katihar",
+        "addressRegion": "Bihar",
+        "postalCode": "854105",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "25.5520", 
+        "longitude": "87.5710"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "10:00",
+        "closes": "20:00"
+      },
+      "sameAs": [
+        "https://www.instagram.com/pritys_makeover_salon/",
+        "https://www.facebook.com/smily.prity.90/"
+      ]
+    }
+    </script>
+
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --gold: #b5651d;
+            --gold-light: #d4af37;
+            --gold-gradient: linear-gradient(135deg, #b5651d 0%, #e5c572 100%);
+            --black: #1a1a1a;
+            --grey: #f4f4f4;
+            --white: #ffffff;
+            --font-serif: 'Cinzel', serif;
+            --font-sans: 'Lato', sans-serif;
+            --shadow: 0 10px 30px rgba(0,0,0,0.1);
+            --transition: all 0.4s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            color: var(--black);
+            background-color: #fdfbf7; /* Warm white/cream */
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; object-fit: cover; }
+
+        /* --- TYPOGRAPHY --- */
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 700;
+            color: var(--black);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+            padding-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--gold-gradient);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 3rem;
+        }
+
+        /* --- BUTTONS --- */
+        .btn {
+            display: inline-block;
+            padding: 12px 35px;
+            font-family: var(--font-sans);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 50px;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .btn-gold {
+            background: var(--gold-gradient);
+            color: var(--white);
+            box-shadow: 0 5px 15px rgba(181, 101, 29, 0.4);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(181, 101, 29, 0.6);
+        }
+
+        /* --- NAVBAR --- */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: var(--transition);
+            padding: 20px 0;
+            background: transparent;
+        }
+
+        header.scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+            padding: 15px 0;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--black);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span { color: var(--gold); }
+        .logo i { font-size: 1.2rem; color: var(--gold); }
+
+        .nav-menu {
+            display: flex;
+            gap: 40px;
+        }
+
+        .nav-link {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--black);
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background: var(--gold);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after { width: 100%; }
+        
+        /* Mobile Toggle */
+        .mobile-toggle { display: none; font-size: 1.5rem; cursor: pointer; }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            width: 100%;
+            /* Updated High Quality Image - Warm Indian Bridal Vibe */
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1610173824052-b8832a82645e?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 20px;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            margin-bottom: 2rem;
+            display: block;
+        }
+
+        /* --- ABOUT SECTION --- */
+        .section { padding: 80px 20px; }
+        
+        .about-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-img {
+            position: relative;
+        }
+        
+        .about-img img {
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            width: 100%;
+            height: 500px;
+        }
+
+        .about-img::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 100%;
+            height: 100%;
+            border: 2px solid var(--gold);
+            z-index: -1;
+            border-radius: 10px;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        /* --- SERVICES SECTION --- */
+        .services { background-color: var(--white); }
+        .services-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            text-align: center;
+            padding-bottom: 20px;
+            border: 1px solid #eee;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(181, 101, 29, 0.2);
+        }
+
+        .service-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .service-card h3 {
+            margin: 20px 0 10px;
+            font-size: 1.5rem;
+        }
+
+        .service-card p {
+            color: #666;
+            padding: 0 20px;
+            font-size: 0.95rem;
+        }
+
+        /* --- GALLERY / SOCIAL SECTION (UPDATED) --- */
+        .gallery-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 400px; /* Taller for Instagram feel */
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            background: #000;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            transition: transform 0.5s ease;
+            opacity: 0.9;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: var(--transition);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .gallery-item:hover .gallery-overlay { opacity: 1; }
+        .gallery-item:hover img { transform: scale(1.1); opacity: 0.5; }
+
+        .insta-btn {
+            margin-top: 15px;
+            padding: 10px 25px;
+            background: var(--gold-gradient);
+            color: var(--white);
+            border-radius: 30px;
+            font-weight: bold;
+            border: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .gallery-caption {
+            color: var(--white);
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        /* --- TESTIMONIALS --- */
+        .testimonials { background: #fdfbf7; }
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .testimonial-slide {
+            display: none;
+            padding: 40px;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+
+        .testimonial-slide.active { display: block; animation: fadeEffect 1s; }
+
+        .testimonial-text {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .client-name {
+            font-family: var(--font-serif);
+            font-weight: 700;
+            color: var(--gold);
+        }
+        
+        .rating { color: var(--gold); margin-top: 10px; }
+
+        @keyframes fadeEffect {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        /* --- CONTACT --- */
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(181, 101, 29, 0.1);
+            color: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            margin-right: 20px;
+        }
+
+        .info-content h4 { font-size: 1.1rem; margin-bottom: 5px; }
+        .info-content p { color: #666; font-size: 0.95rem; }
+
+        .map-container {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 100%;
+            min-height: 400px;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 20px 20px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .social-links { margin-bottom: 30px; }
+        .social-links a {
+            display: inline-flex;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            color: var(--white);
+            border-radius: 50%;
+            align-items: center;
+            justify-content: center;
+            margin: 0 10px;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover { background: var(--gold); transform: translateY(-3px); }
+
+        .copyright {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        /* --- ANIMATIONS --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .reveal {
+            position: relative;
+            transform: translateY(50px);
+            opacity: 0;
+            transition: 1s all ease;
+        }
+        .reveal.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .hero {
+                background-attachment: scroll; /* Fix for mobile parallax */
+                background-position: center;
+            }
+            .hero-title { font-size: 2.5rem; }
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                height: 100vh;
+                background: var(--white);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                transition: 0.5s;
+                box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+            }
+            .nav-menu.active { right: 0; }
+            .mobile-toggle { display: block; color: var(--black); z-index: 1001; }
+            .about-grid, .contact-container, .gallery-grid { grid-template-columns: 1fr; }
+            .section { padding: 60px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="#" class="logo"><i class="fa-solid fa-crown"></i> Prity'<span>Parlour</span></a>
+            <div class="mobile-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link" onclick="toggleMenu()">About</a></li>
+                <li><a href="#services" class="nav-link" onclick="toggleMenu()">Services</a></li>
+                <li><a href="#social-gallery" class="nav-link" onclick="toggleMenu()">Gallery</a></li>
+                <li><a href="#testimonials" class="nav-link" onclick="toggleMenu()">Reviews</a></li>
+                <li><a href="#contact" class="nav-link" onclick="toggleMenu()">Contact</a></li>
+                <li><a href="https://wa.me/6207344063" class="btn btn-gold" style="padding: 8px 20px; font-size: 0.8rem;">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-subtitle">Welcome to Prity' Beauty Parlour</span>
+            <h1 class="hero-title">Luxury Beauty & <br>Bridal Elegance</h1>
+            <p style="font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.9;">Katihar's Most Exclusive Destination for Bridal Makeovers & Premium Salon Services.</p>
+            <a href="https://wa.me/6207344063?text=Hi%20Prity'%20Parlour,%20I%20would%20like%20to%20book%20an%20appointment." class="btn btn-gold">
+                <i class="fab fa-whatsapp"></i> Book Appointment
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="section-title">Our Story</div>
+        <div class="section-subtitle">Elegance Redefined</div>
+        
+        <div class="about-grid reveal">
+            <div class="about-img">
+                <!-- AI Placeholder for Salon Interior -->
+                <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?q=80&w=1000" alt="Prity Beauty Parlour Interior" loading="lazy">
+            </div>
+            <div class="about-text">
+                <h3>The Art of Beauty in Katihar</h3>
+                <br>
+                <p>Welcome to <strong>Prity' Beauty Parlour</strong>, where we believe every woman deserves to look and feel like a queen. Located in the heart of Katihar at Durgasthan, we specialize in high-end bridal makeovers, advanced skincare, and hair transformations.</p>
+                <p>Led by passion and expertise, our salon offers a sanctuary of relaxation and style. We use premium international products to ensure you glow with confidence.</p>
+                
+                <div style="margin-top: 20px;">
+                    <span style="margin-right: 20px; font-weight: bold;"><i class="fas fa-check-circle" style="color: var(--gold);"></i> Premium Products</span>
+                    <span style="font-weight: bold;"><i class="fas fa-check-circle" style="color: var(--gold);"></i> Certified Experts</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="section-title">Our Services</div>
+        <div class="section-subtitle">Curated for Perfection</div>
+
+        <div class="services-container reveal">
+            <!-- Card 1 -->
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=800" class="service-img" alt="Bridal Makeup" loading="lazy">
+                <h3>Bridal Makeup</h3>
+                <p>Signature HD and Airbrush bridal makeup to make your special day unforgettable. Traditional and modern Indian looks.</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1487412947132-26c25fc49c1e?q=80&w=800" class="service-img" alt="Party Makeup" loading="lazy">
+                <h3>Party & Event Glam</h3>
+                <p>Subtle, glamourous, or bold looks for receptions, engagements, and parties. tailored to your outfit.</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?q=80&w=800" class="service-img" alt="Hair Styling" loading="lazy">
+                <h3>Hair Styling & Care</h3>
+                <p>From intricate bridal buns to rebonding, smoothing, and keratin treatments for silky, healthy hair.</p>
+            </div>
+            <!-- Card 4 -->
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=800" class="service-img" alt="Skin & Facials" loading="lazy">
+                <h3>Skin & Facials</h3>
+                <p>Rejuvenating facials, diamond polishing, and skincare rituals to give your skin a radiant, youthful glow.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social & Gallery Section (UPDATED) -->
+    <section class="section" id="social-gallery">
+        <div class="section-title">Social & Gallery</div>
+        <div class="section-subtitle">Latest from @pritys_makeover_salon</div>
+
+        <div class="gallery-grid reveal">
+            
+            <!-- Item 1: Owner/Reel - DSmots... -->
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800" alt="Owner Prity" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4 class="gallery-caption">Owner & Styles</h4>
+                    <a href="https://www.instagram.com/p/DSmots2kpzJ/?img_index=1" target="_blank" class="insta-btn">
+                        <i class="fab fa-instagram"></i> View Post
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 2: DSHkv... -->
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=800" alt="Makeup Artistry" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4 class="gallery-caption">Latest Makeover</h4>
+                    <a href="https://www.instagram.com/p/DSHkvH8gVKx/?img_index=1" target="_blank" class="insta-btn">
+                        <i class="fab fa-instagram"></i> View Post
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 3: DPZVfh... (Grouped Gallery Album) -->
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1616166330003-8e1bbb325ea4?q=80&w=800" alt="Gallery Album" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4 class="gallery-caption">Photo Gallery Album</h4>
+                    <p style="color: #eee; font-size: 0.9rem;">Swipe to see more looks</p>
+                    <a href="https://www.instagram.com/p/DPZVfhFkoEM/?img_index=1" target="_blank" class="insta-btn">
+                        <i class="fab fa-instagram"></i> Open Album
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 4: DOpu... -->
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdd403348?q=80&w=800" alt="Makeup Look" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4 class="gallery-caption">Trending Look</h4>
+                    <a href="https://www.instagram.com/p/DOpuBwOkgAv/" target="_blank" class="insta-btn">
+                        <i class="fab fa-instagram"></i> View Reel
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 5: DOym... -->
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=800" alt="Cosmetics" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4 class="gallery-caption">Beauty Updates</h4>
+                    <a href="https://www.instagram.com/p/DOymJBAEkez/" target="_blank" class="insta-btn">
+                        <i class="fab fa-instagram"></i> View Post
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 6: DPB53... -->
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?q=80&w=800" alt="Salon Life" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4 class="gallery-caption">Salon Moments</h4>
+                    <a href="https://www.instagram.com/p/DPB536dkpyI/" target="_blank" class="insta-btn">
+                        <i class="fab fa-instagram"></i> View Post
+                    </a>
+                </div>
+            </div>
+
+        </div>
+        
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="https://www.instagram.com/pritys_makeover_salon/" target="_blank" class="btn btn-gold">
+                <i class="fab fa-instagram"></i> Follow Us for More
+            </a>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="section-title">Client Love</div>
+        <div class="section-subtitle">What They Say</div>
+
+        <div class="testimonial-slider reveal">
+            <!-- Review 1 -->
+            <div class="testimonial-slide active">
+                <div class="testimonial-text">"Prity Di is absolutely magical! She did my bridal makeup and I looked exactly how I dreamed. The base was flawless and stayed all night. Best parlour in Katihar!"</div>
+                <div class="client-name">- Anjali Kumari</div>
+                <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+            <!-- Review 2 -->
+            <div class="testimonial-slide">
+                <div class="testimonial-text">"Amazing services. I went for hair smoothening and a facial. The staff is very professional and the ambiance is so luxurious. Highly recommended!"</div>
+                <div class="client-name">- Suman Gupta</div>
+                <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+            <!-- Review 3 -->
+            <div class="testimonial-slide">
+                <div class="testimonial-text">"Best makeup artist in town. She understands skin tones very well. My engagement look was praised by everyone. Thank you Prity' Beauty Parlour!"</div>
+                <div class="client-name">- Neha Singh</div>
+                <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="section-title">Visit Us</div>
+        <div class="section-subtitle">Get in Touch</div>
+
+        <div class="contact-container reveal">
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-content">
+                        <h4>Our Location</h4>
+                        <p>Durgasthan, 1 No Colony, Kalibari,<br>Tiarpara, Katihar, Bihar 854105</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div class="info-content">
+                        <h4>Call Us</h4>
+                        <p><a href="tel:+916207344063">+91 6207344063</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+                    <div class="info-content">
+                        <h4>WhatsApp</h4>
+                        <p><a href="https://wa.me/6207344063">+91 6207344063</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-clock"></i></div>
+                    <div class="info-content">
+                        <h4>Opening Hours</h4>
+                        <p>Mon - Sun: 10:00 AM - 08:00 PM</p>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/6207344063" class="btn btn-gold" style="width: 100%; text-align: center; margin-top: 20px;">Book via WhatsApp</a>
+            </div>
+
+            <div class="map-container">
+                <!-- Embedded Google Map -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3596.5!2d87.56!3d25.55!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDMzJzAwLjAiTiA4N8KwMzQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" 
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">Prity' Beauty Parlour</div>
+        <div class="social-links">
+            <a href="https://www.facebook.com/smily.prity.90/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/pritys_makeover_salon/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/6207344063" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p class="copyright">&copy; 2024 Prity' Beauty Parlour. All Rights Reserved. <br> Luxury Salon in Katihar, Bihar.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Sticky Navbar Effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const menu = document.querySelector('.nav-menu');
+            const toggle = document.querySelector('.mobile-toggle');
+            menu.classList.toggle('active');
+            
+            // Change icon
+            if(menu.classList.contains('active')){
+                toggle.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                toggle.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        }
+
+        // Testimonial Slider Auto-Play
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("testimonial-slide");
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+                slides[i].classList.remove('active');
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}
+            slides[slideIndex-1].style.display = "block";
+            slides[slideIndex-1].classList.add('active');
+            setTimeout(showSlides, 4000); // Change image every 4 seconds
+        }
+
+        // Scroll Animation (Fade In)
+        window.addEventListener('scroll', reveal);
+        function reveal(){
+            var reveals = document.querySelectorAll('.reveal');
+            for(var i = 0; i < reveals.length; i++){
+                var windowheight = window.innerHeight;
+                var revealtop = reveals[i].getBoundingClientRect().top;
+                var revealpoint = 150;
+                if(revealtop < windowheight - revealpoint){
+                    reveals[i].classList.add('active');
+                }
+            }
+        }
+    </script>
+</body>
+</html>
